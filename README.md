@@ -1,3 +1,6 @@
+# CodeAlpha_DiseasePrediction
+
+Heart disease prediction using Logistic Regression and Random Forest
 ## Data
 UCI Heart Disease dataset: 303 patients, 13 features. Target converted to disease / no disease.
 
